@@ -1,0 +1,5 @@
+name: poop_wars_relay
+description: Tiny room relay for Poop Wars online matches.
+publish_to: none
+environment:
+  sdk: ^3.5.0
